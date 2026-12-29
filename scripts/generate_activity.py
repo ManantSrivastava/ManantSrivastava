@@ -20,13 +20,13 @@ DEFAULT_OUT = ROOT / "assets" / "activity-card.svg"
 USERNAME = os.environ.get("GITHUB_USERNAME") or os.environ.get("GITHUB_REPOSITORY_OWNER") or "ManantSrivastava"
 TOKEN = os.environ.get("GITHUB_TOKEN")
 
-# Matches the snake's green contribution dots on #121019
+# Matches the #E9DFFF lavender contribution boxes on #121019 (green snake eats them!)
 SNAKE_DOT_COLORS = [
     "#1B1726",  # 0 contributions
-    "#0e4429",  # quartile 1
-    "#006d32",  # quartile 2
-    "#26a641",  # quartile 3
-    "#39d353",  # quartile 4
+    "#4A3556",  # quartile 1
+    "#8B68A0",  # quartile 2
+    "#C1A8DE",  # quartile 3
+    "#E9DFFF",  # quartile 4
 ]
 
 # Fallback static ramp (only used if no --snake SVG is supplied)
