@@ -88,19 +88,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/activity-card.svg" width="100%" alt="Public Contribution Activity and Month-by-Month Chart" />
-</div>
-
----
-
-### 🐍 Contribution Journey
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ManantSrivastava/ManantSrivastava/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ManantSrivastava/ManantSrivastava/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/ManantSrivastava/ManantSrivastava/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
+  <img src="./assets/activity-card.svg" width="100%" alt="Public Contribution Activity with Live Snake and Month-by-Month Chart" />
 </div>
 
 ---
