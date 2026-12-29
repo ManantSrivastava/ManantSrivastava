@@ -105,23 +105,31 @@ def write_whoami_terminal() -> None:
 
     y = 78
     row_svg = []
-    for k, v, color in rows:
+    for idx, (k, v, color) in enumerate(rows):
+        b = 0.15 + idx * 0.11
         row_svg.append(
+            f'<g opacity="0">'
             f'<text x="26" y="{y}" font-size="11.4" font-family="\'SFMono-Regular\', Consolas, \'Liberation Mono\', Menlo, monospace" fill="#A8D0DC">{k}</text>'
             f'<text x="96" y="{y}" font-size="11.4" font-family="\'SFMono-Regular\', Consolas, \'Liberation Mono\', Menlo, monospace" fill="#5E5160">:</text>'
             f'<text x="110" y="{y}" font-size="11.4" font-family="\'SFMono-Regular\', Consolas, \'Liberation Mono\', Menlo, monospace" fill="{color}">{v}</text>'
+            f'<animate attributeName="opacity" from="0" to="1" begin="{b:.2f}s" dur="0.32s" fill="freeze"/>'
+            f'</g>'
         )
         y += 22
 
     divider_y = y - 6
     fy = divider_y + 42
     focus_svg = []
-    for k, v in focus:
+    for idx, (k, v) in enumerate(focus):
         val_esc = v.replace("&", "&amp;")
+        b = 0.78 + idx * 0.11
         focus_svg.append(
+            f'<g opacity="0">'
             f'<text x="26" y="{fy}" font-size="11.2" font-family="\'SFMono-Regular\', Consolas, \'Liberation Mono\', Menlo, monospace" fill="#C796AE">{k}</text>'
             f'<text x="96" y="{fy}" font-size="11.2" font-family="\'SFMono-Regular\', Consolas, \'Liberation Mono\', Menlo, monospace" fill="#5E5160">:</text>'
             f'<text x="110" y="{fy}" font-size="11.2" font-family="\'SFMono-Regular\', Consolas, \'Liberation Mono\', Menlo, monospace" fill="#DBD6E0">{val_esc}</text>'
+            f'<animate attributeName="opacity" from="0" to="1" begin="{b:.2f}s" dur="0.32s" fill="freeze"/>'
+            f'</g>'
         )
         fy += 21.5
 
@@ -129,11 +137,15 @@ def write_whoami_terminal() -> None:
     chip_y = 342
     chip_x = 24
     chips_svg = []
-    for chip in stack_chips:
+    for idx, chip in enumerate(stack_chips):
         cw = max(30, len(chip) * 6.9 + 15)
+        b = 1.38 + idx * 0.05
         chips_svg.append(
+            f'<g opacity="0">'
             f'<rect x="{chip_x:.1f}" y="{chip_y}" width="{cw:.1f}" height="22" rx="6" fill="#211A2B" stroke="#50374A" stroke-width="1"/>'
             f'<text x="{chip_x + cw/2:.1f}" y="{chip_y + 15}" text-anchor="middle" font-family="\'SFMono-Regular\', Consolas, \'Liberation Mono\', Menlo, monospace" font-size="10.1" fill="#E9DFFF">{chip}</text>'
+            f'<animate attributeName="opacity" from="0" to="1" begin="{b:.2f}s" dur="0.28s" fill="freeze"/>'
+            f'</g>'
         )
         chip_x += cw + 5.5
 

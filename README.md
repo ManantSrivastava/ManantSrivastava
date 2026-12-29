@@ -8,7 +8,7 @@
   <table>
     <tr>
       <td align="center" width="49%" valign="top">
-        <img src="./assets/portrait-terminal.svg" width="100%" alt="Manant Srivastava terminal portrait" />
+        <img src="./assets/portrait-animation.gif" width="100%" alt="Manant Srivastava animated particle portrait" />
       </td>
       <td align="center" width="51%" valign="top">
         <img src="./assets/whoami-terminal.svg" width="100%" alt="Manant Srivastava whoami terminal card" />
