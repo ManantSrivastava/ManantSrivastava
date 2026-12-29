@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="148" viewBox="0 0 900 148" role="img" aria-label="Hii, I'm Manant Srivastava">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="122" viewBox="0 0 900 122" role="img" aria-label="Hi, I'm Manant Srivastava">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#171321"/>
@@ -20,47 +20,35 @@
       <stop offset="100%" stop-color="#A8D0DC"/>
     </linearGradient>
     <clipPath id="clip">
-      <rect x="0.75" y="0.75" width="898.5" height="146.5" rx="14" ry="14"/>
+      <rect x="0.75" y="0.75" width="898.5" height="120.5" rx="14" ry="14"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#clip)">
-    <rect width="900" height="148" fill="url(#bg)"/>
-    <rect width="900" height="148" fill="url(#aura1)"/>
-    <rect width="900" height="148" fill="url(#aura2)"/>
+    <rect width="900" height="122" fill="url(#bg)"/>
+    <rect width="900" height="122" fill="url(#aura1)"/>
+    <rect width="900" height="122" fill="url(#aura2)"/>
 
-    <!-- Subtle decorative grid dots -->
+    <!-- Subtle decorative dot cluster -->
     <g fill="#E9DFFF" fill-opacity="0.06">
       <circle cx="800" cy="30" r="2"/><circle cx="820" cy="30" r="2"/><circle cx="840" cy="30" r="2"/><circle cx="860" cy="30" r="2"/>
       <circle cx="800" cy="50" r="2"/><circle cx="820" cy="50" r="2"/><circle cx="840" cy="50" r="2"/><circle cx="860" cy="50" r="2"/>
-      <circle cx="800" cy="70" r="2"/><circle cx="820" cy="70" r="2"/><circle cx="840" cy="70" r="2"/><circle cx="860" cy="70" r="2"/>
-      <circle cx="820" cy="90" r="2"/><circle cx="840" cy="90" r="2"/><circle cx="860" cy="90" r="2"/>
+      <circle cx="820" cy="70" r="2"/><circle cx="840" cy="70" r="2"/><circle cx="860" cy="70" r="2"/>
     </g>
 
     <!-- Terminal breadcrumb -->
-    <text x="42" y="42" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="0.8">
+    <text x="42" y="40" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="0.8">
       <tspan fill="#A8D0DC">manant@github</tspan><tspan fill="#7A7883"> ~ $ </tspan><tspan fill="#CAB9C7">cat ./intro.txt</tspan>
     </text>
 
     <!-- Main heading -->
-    <text x="42" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#E9DFFF" letter-spacing="-0.4">
-      Hii, I&#39;m Manant Srivastava
-    </text>
-
-    <!-- Role subtitle -->
-    <text x="42" y="117" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#CAB9C7" letter-spacing="0.2">
-      <tspan fill="#C796AE">B.Tech CSE (Cyber Security)</tspan>
-      <tspan fill="#5E5160">  |  </tspan>
-      <tspan fill="#DBD6E0">Web Development</tspan>
-      <tspan fill="#5E5160">  |  </tspan>
-      <tspan fill="#A8D0DC">Python &amp; C</tspan>
-      <tspan fill="#5E5160">  |  </tspan>
-      <tspan fill="#A098A4">JKLU Jaipur</tspan>
+    <text x="42" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#E9DFFF" letter-spacing="-0.4">
+      Hi, I&#39;m Manant Srivastava
     </text>
 
     <!-- Bottom accent gradient bar -->
-    <rect x="0" y="141" width="900" height="7" fill="url(#accentBar)" fill-opacity="0.95"/>
+    <rect x="0" y="115" width="900" height="7" fill="url(#accentBar)" fill-opacity="0.95"/>
   </g>
 
-  <rect x="0.75" y="0.75" width="898.5" height="146.5" rx="14" ry="14" fill="none" stroke="#3A3843" stroke-width="1.4"/>
+  <rect x="0.75" y="0.75" width="898.5" height="120.5" rx="14" ry="14" fill="none" stroke="#3A3843" stroke-width="1.4"/>
 </svg>

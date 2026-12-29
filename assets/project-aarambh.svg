@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="108" viewBox="0 0 290 108" role="img" aria-label="AARAMBH'26 - Fresher Orientation Site">
+  <defs>
+    <linearGradient id="top_project_aarambh" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C796AE"/>
+      <stop offset="100%" stop-color="#A8D0DC"/>
+    </linearGradient>
+    <clipPath id="clip_project_aarambh">
+      <rect x="0.75" y="0.75" width="288.5" height="106.5" rx="14" ry="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip_project_aarambh)">
+    <rect width="290" height="108" fill="#121019"/>
+    <rect x="0" y="0" width="290" height="4" fill="url(#top_project_aarambh)"/>
+
+    <text x="20" y="33" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="600" fill="#C796AE" letter-spacing="1.0">02 // ORIENTATION SITE</text>
+    <text x="20" y="63" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#E9DFFF" letter-spacing="-0.2">AARAMBH'26</text>
+    <text x="20" y="86" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" fill="#CAB9C7">Fresher Orientation Site</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="288.5" height="106.5" rx="14" ry="14" fill="none" stroke="#3A3843" stroke-width="1.3"/>
+</svg>

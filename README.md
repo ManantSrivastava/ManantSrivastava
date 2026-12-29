@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header-banner.svg" width="100%" alt="Hii, I'm Manant Srivastava" />
+  <img src="https://raw.githubusercontent.com/ManantSrivastava/ManantSrivastava/main/assets/header-banner.svg?v=3" width="100%" alt="Hi, I'm Manant Srivastava" />
 </div>
 
 <br/>
@@ -8,44 +8,35 @@
   <table>
     <tr>
       <td align="center" width="49%" valign="top">
-        <img src="./assets/portrait-animation.gif" width="100%" alt="Manant Srivastava animated particle portrait" />
+        <img src="https://raw.githubusercontent.com/ManantSrivastava/ManantSrivastava/main/assets/portrait-animation.gif?v=2" width="100%" alt="Manant Srivastava animated particle portrait" />
       </td>
       <td align="center" width="51%" valign="top">
-        <img src="./assets/whoami-terminal.svg" width="100%" alt="Manant Srivastava whoami terminal card" />
+        <img src="https://raw.githubusercontent.com/ManantSrivastava/ManantSrivastava/main/assets/whoami-terminal.svg?v=5" width="100%" alt="Manant Srivastava whoami terminal card" />
       </td>
     </tr>
   </table>
 </div>
 
----
+<br/>
 
-### 💫 About Me
+## Commit Pulse
 
-- 🎓 Pursuing **B.Tech in Computer Science & Engineering (Cyber Security)** at **JK Lakshmipat University, Jaipur** (`2025–2029` · CGPA **8.821/10** after Year 1)
-- 🌐 **Web Developer** for **SANKALP'27 International Conference** *(selected as 1 of 3 students on the official website team)*
-- 🛠️ **Tech Team Volunteer** for **AARAMBH'26 Freshers Orientation** *(Admin Portal, QR-based event entry system & role-based access)*
-- 🌱 Currently diving deeper into **Data Structures & Algorithms**, **Full-Stack Web Development**, and **Cyber Security**
-- ⚡ Hackathon builder — **Adobe University Hackathon** & **LNMHacks 8.0** (72-hour hackathon)
+<div align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=ManantSrivastava&background=121019&border=3A3843&stroke=3A3843&ring=E9DFFF&fire=C796AE&currStreakNum=E9DFFF&sideNums=A8D0DC&currStreakLabel=E9DFFF&sideLabels=CAB9C7&dates=A098A4&border_radius=14"
+    alt="Manant Srivastava GitHub Streak"
+  />
+</div>
 
----
+<br/>
 
-### 🌐 Socials
+<div align="center">
+  <img src="./assets/activity-card.svg" width="100%" alt="Public Contribution Activity with Live Snake and Month-by-Month Chart" />
+</div>
 
-<p>
-  <a href="https://www.linkedin.com/in/manant-srivastava-64140b365">
-    <img src="https://img.shields.io/badge/LinkedIn-1A1624?style=for-the-badge&logo=linkedin&logoColor=E9DFFF&labelColor=50374A" alt="LinkedIn" />
-  </a>
-  <a href="mailto:manant.srivastava01@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1A1624?style=for-the-badge&logo=gmail&logoColor=E9DFFF&labelColor=915073" alt="Email" />
-  </a>
-  <a href="https://github.com/ManantSrivastava">
-    <img src="https://img.shields.io/badge/GitHub-1A1624?style=for-the-badge&logo=github&logoColor=E9DFFF&labelColor=422B38" alt="GitHub" />
-  </a>
-</p>
+<br/>
 
----
-
-### 💻 Tech Stack
+## What I Build With
 
 <p>
   <img src="https://img.shields.io/badge/Python-1A1624?style=for-the-badge&logo=python&logoColor=E9DFFF&labelColor=50374A" alt="Python" />
@@ -60,33 +51,38 @@
   <img src="https://img.shields.io/badge/VS%20Code-1A1624?style=for-the-badge&logo=visualstudiocode&logoColor=A8D0DC&labelColor=50374A" alt="VS Code" />
 </p>
 
-> **Core Foundations:** Data Structures & Algorithms · DBMS · Digital Electronics · Cyber Security
+<br/>
 
----
+## Find Me
 
-### 🚀 Featured Projects
+<p>
+  <a href="https://www.linkedin.com/in/manant-srivastava-64140b365"><img src="./assets/badge-linkedin.svg" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:manant.srivastava01@gmail.com"><img src="./assets/badge-email.svg" alt="Email" /></a>&nbsp;
+  <a href="https://github.com/ManantSrivastava"><img src="./assets/badge-github.svg" alt="GitHub" /></a>
+</p>
 
-| Project | Role / Stack | Highlights |
-| :--- | :--- | :--- |
-| **SANKALP'27 International Conference Website** | Web Dev Team, JKLU · Firebase | Selected as 1 of 3 students; built venue, sponsors, travel, hotels, facilities, FAQ, registration & Credits sections with Firebase-backed dynamic data. |
-| **AARAMBH'26 Orientation Website & Admin Portal** | Tech Team Volunteer, JKLU | Built responsive hero/UI, Admin Portal (events, announcements, duties, 10 scanner accounts), QR registration/entry page, anonymous/named feedback & RBAC. |
-| **Play 2 Win — LNMHacks 8.0** | Android App · 72-hr Hackathon | Built an Android task & quiz application with verified challenges and a reward system alongside teammates. |
-| **Food Delivery Management System** | MySQL · DBMS | Designed normalized relational schema (customers, restaurants, items, orders, order items) with full ER diagram and PK/FK constraints. |
-| **Washing Machine FSM Simulator** | Python · Digital Electronics | Implemented a Finite State Machine modeling `Idle`, `Fill`, `Wash`, `Rinse`, `Spin`, and `Drain` states with transition control logic. |
+<br/>
 
----
-
-### 📊 GitHub Stats
+## ~/builds
 
 <div align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=ManantSrivastava&background=121019&border=3A3843&stroke=3A3843&ring=E9DFFF&fire=C796AE&currStreakNum=E9DFFF&sideNums=A8D0DC&currStreakLabel=E9DFFF&sideLabels=CAB9C7&dates=A098A4&border_radius=14"
-    alt="Manant Srivastava GitHub Streak"
-  />
+  <table>
+    <tr>
+      <td align="center" width="33%" valign="top">
+        <img src="https://raw.githubusercontent.com/ManantSrivastava/ManantSrivastava/main/assets/project-sankalp.svg?v=2" width="100%" alt="SANKALP'27 International Conference Website" />
+      </td>
+      <td align="center" width="33%" valign="top">
+        <img src="https://raw.githubusercontent.com/ManantSrivastava/ManantSrivastava/main/assets/project-aarambh.svg?v=3" width="100%" alt="AARAMBH'26 Fresher Orientation Site" />
+      </td>
+      <td align="center" width="33%" valign="top">
+        <img src="https://raw.githubusercontent.com/ManantSrivastava/ManantSrivastava/main/assets/project-play2win.svg?v=2" width="100%" alt="Play 2 Win — LNMHacks 8.0" />
+      </td>
+    </tr>
+  </table>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/activity-card.svg" width="100%" alt="Public Contribution Activity with Live Snake and Month-by-Month Chart" />
+  <img src="https://raw.githubusercontent.com/ManantSrivastava/ManantSrivastava/main/assets/footer-tagline.svg?v=1" width="100%" alt="Build. Break. Secure. Repeat." />
 </div>

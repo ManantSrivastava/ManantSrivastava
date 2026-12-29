@@ -197,8 +197,7 @@ def build_base_chrome() -> np.ndarray:
     for text, color in [
         ("manant@jklu", CYAN_HEX),
         (" ~ $ ", DIM_HEX),
-        ("./portrait.sh", LAV_HEX),
-        (" --assemble", ROSE_HEX),
+        ("build · break · learn", LAV_HEX),
     ]:
         draw.text((x, CARD_H - 23), text, fill=color, font=f_foot)
         x += draw.textlength(text, font=f_foot)
