@@ -83,7 +83,7 @@ def write_whoami_terminal() -> None:
     ]
     currently_rows = [
         ("building", "SANKALP'27 Conference Website",       "#DBD6E0"),
-        ("built",    "AARAMBH'26 Portal & QR Entry System", "#DBD6E0"),
+        ("built",    "AARAMBH'26 Fresher Orientation Site", "#DBD6E0"),
         ("learning", "DSA, Full-Stack Web & Cyber Security","#C796AE"),
         ("events",   "Adobe Univ. Hackathon · LNMHacks 8.0","#DBD6E0"),
     ]

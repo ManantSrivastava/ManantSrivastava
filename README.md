@@ -11,7 +11,7 @@
         <img src="https://raw.githubusercontent.com/ManantSrivastava/ManantSrivastava/main/assets/portrait-animation.gif?v=2" width="100%" alt="Manant Srivastava animated particle portrait" />
       </td>
       <td align="center" width="51%" valign="top">
-        <img src="https://raw.githubusercontent.com/ManantSrivastava/ManantSrivastava/main/assets/whoami-terminal.svg?v=5" width="100%" alt="Manant Srivastava whoami terminal card" />
+        <img src="https://raw.githubusercontent.com/ManantSrivastava/ManantSrivastava/main/assets/whoami-terminal.svg?v=6" width="100%" alt="Manant Srivastava whoami terminal card" />
       </td>
     </tr>
   </table>
