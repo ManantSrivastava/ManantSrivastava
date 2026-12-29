@@ -90,16 +90,3 @@
 <div align="center">
   <img src="./assets/activity-card.svg" width="100%" alt="Public Contribution Activity with Live Snake and Month-by-Month Chart" />
 </div>
-
----
-
-### 🏆 GitHub Trophies
-
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img
-      src="https://github-profile-trophy-liard-delta.vercel.app/?username=ManantSrivastava&theme=aura&no-bg=true&no-frame=true&column=6&row=2&margin-w=10&margin-h=10"
-      alt="Manant Srivastava GitHub Trophies"
-    />
-  </a>
-</div>
