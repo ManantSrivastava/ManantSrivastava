@@ -2,7 +2,7 @@
   <defs>
     <linearGradient id="barOrange" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#FFE4CC"/>
-      <stop offset="30%" stop-color="#FF9F43"/>
+      <stop offset="32%" stop-color="#FF9F43"/>
       <stop offset="100%" stop-color="#B84B1A"/>
     </linearGradient>
   </defs>
