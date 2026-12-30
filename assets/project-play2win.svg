@@ -2,7 +2,7 @@
   <defs>
     <linearGradient id="top_project_play2win" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#39D353"/>
-      <stop offset="100%" stop-color="#A8D0DC"/>
+      <stop offset="100%" stop-color="#F7C97E"/>
     </linearGradient>
     <clipPath id="clip_project_play2win">
       <rect x="0.75" y="0.75" width="288.5" height="106.5" rx="14" ry="14"/>
@@ -10,13 +10,13 @@
   </defs>
 
   <g clip-path="url(#clip_project_play2win)">
-    <rect width="290" height="108" fill="#121019"/>
+    <rect width="290" height="108" fill="#14100E"/>
     <rect x="0" y="0" width="290" height="4" fill="url(#top_project_play2win)"/>
 
     <text x="20" y="33" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="600" fill="#39D353" letter-spacing="1.0">03 // HACKATHON BUILD</text>
-    <text x="20" y="63" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#E9DFFF" letter-spacing="-0.2">Play 2 Win</text>
-    <text x="20" y="86" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" fill="#CAB9C7">LNMHacks 8.0 · 72-Hr Hackathon</text>
+    <text x="20" y="63" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFE4CC" letter-spacing="-0.2">Play 2 Win</text>
+    <text x="20" y="86" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" fill="#E0BFA8">LNMHacks 8.0 · 72-Hr Hackathon</text>
   </g>
 
-  <rect x="0.75" y="0.75" width="288.5" height="106.5" rx="14" ry="14" fill="none" stroke="#3A3843" stroke-width="1.3"/>
+  <rect x="0.75" y="0.75" width="288.5" height="106.5" rx="14" ry="14" fill="none" stroke="#3D302A" stroke-width="1.3"/>
 </svg>

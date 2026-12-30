@@ -1,4 +1,4 @@
-"""Generate 3 minimal #121019 / #E9DFFF SVG project cards for Featured Projects."""
+"""Generate 3 minimal #14100E / #FF8A3D / #FFE4CC SVG project cards for Featured Projects."""
 
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -9,18 +9,18 @@ CARDS = [
     {
         "filename": "project-sankalp.svg",
         "tag": "01 // CONFERENCE SITE",
-        "tag_color": "#A8D0DC",
-        "accent_l": "#E9DFFF",
-        "accent_r": "#915073",
+        "tag_color": "#F7C97E",
+        "accent_l": "#FFE4CC",
+        "accent_r": "#D46224",
         "title": "SANKALP'27",
         "subtitle": "International Conference Website",
     },
     {
         "filename": "project-aarambh.svg",
         "tag": "02 // ORIENTATION SITE",
-        "tag_color": "#C796AE",
-        "accent_l": "#C796AE",
-        "accent_r": "#A8D0DC",
+        "tag_color": "#FF8A3D",
+        "accent_l": "#FF8A3D",
+        "accent_r": "#F7C97E",
         "title": "AARAMBH'26",
         "subtitle": "Fresher Orientation Site",
     },
@@ -29,7 +29,7 @@ CARDS = [
         "tag": "03 // HACKATHON BUILD",
         "tag_color": "#39D353",
         "accent_l": "#39D353",
-        "accent_r": "#A8D0DC",
+        "accent_r": "#F7C97E",
         "title": "Play 2 Win",
         "subtitle": "LNMHacks 8.0 · 72-Hr Hackathon",
     },
@@ -51,15 +51,15 @@ def render_card(cfg: dict) -> str:
   </defs>
 
   <g clip-path="url(#clip_{gid})">
-    <rect width="{w}" height="{h}" fill="#121019"/>
+    <rect width="{w}" height="{h}" fill="#14100E"/>
     <rect x="0" y="0" width="{w}" height="4" fill="url(#top_{gid})"/>
 
     <text x="20" y="33" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="600" fill="{cfg['tag_color']}" letter-spacing="1.0">{escape(cfg['tag'])}</text>
-    <text x="20" y="63" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#E9DFFF" letter-spacing="-0.2">{escape(cfg['title'])}</text>
-    <text x="20" y="86" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" fill="#CAB9C7">{escape(cfg['subtitle'])}</text>
+    <text x="20" y="63" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFE4CC" letter-spacing="-0.2">{escape(cfg['title'])}</text>
+    <text x="20" y="86" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" fill="#E0BFA8">{escape(cfg['subtitle'])}</text>
   </g>
 
-  <rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="14" ry="14" fill="none" stroke="#3A3843" stroke-width="1.3"/>
+  <rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="14" ry="14" fill="none" stroke="#3D302A" stroke-width="1.3"/>
 </svg>
 """
 

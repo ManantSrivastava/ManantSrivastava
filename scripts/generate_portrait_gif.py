@@ -1,7 +1,7 @@
 """Generate an animated macOS terminal portrait GIF matching the reel's
-particle-cloud-to-portrait materialization effect in #121019 / #E9DFFF palette.
+particle-cloud-to-portrait materialization effect in #14100E / #FF8A3D / #FFE4CC palette.
 
-Output: assets/portrait-animation.gif (seamless loop, crisp #E9DFFF duotone portrait)
+Output: assets/portrait-animation.gif (seamless loop, crisp warm-orange duotone portrait)
 """
 
 from collections import deque
@@ -24,17 +24,17 @@ FRAME_X1, FRAME_Y1 = CARD_W - PAD_X, CARD_H - FOOT_H - PAD_Y
 FRAME_W = FRAME_X1 - FRAME_X0
 FRAME_H = FRAME_Y1 - FRAME_Y0
 
-# Exact 4th-screenshot palette + #E9DFFF
-BG_HEX = (18, 16, 25)        # #121019
-BAR_HEX = (24, 20, 34)       # #181422
-BORDER_HEX = (58, 56, 67)    # #3A3843
-LAV_HEX = (233, 223, 255)    # #E9DFFF
-MAUVE_HEX = (145, 80, 115)   # #915073
-ROSE_HEX = (199, 150, 174)   # #C796AE
-LILAC_HEX = (202, 185, 199)  # #CAB9C7
-CYAN_HEX = (168, 208, 220)   # #A8D0DC
-MUTED_HEX = (160, 152, 164)  # #A098A4
-DIM_HEX = (122, 120, 131)    # #7A7883
+# Warm obsidian + orange/ember palette
+BG_HEX = (20, 16, 14)        # #14100E
+BAR_HEX = (28, 21, 18)       # #1C1512
+BORDER_HEX = (61, 48, 42)    # #3D302A
+LAV_HEX = (255, 228, 204)    # #FFE4CC (primary warm cream highlight)
+MAUVE_HEX = (184, 75, 26)    # #B84B1A (deep burnt orange)
+ROSE_HEX = (255, 138, 61)    # #FF8A3D (vibrant ember orange)
+LILAC_HEX = (224, 191, 168)  # #E0BFA8 (soft apricot)
+CYAN_HEX = (247, 201, 126)   # #F7C97E (warm golden amber)
+MUTED_HEX = (173, 154, 142)  # #AD9A8E (warm taupe)
+DIM_HEX = (133, 115, 104)    # #857368 (warm muted)
 
 
 def load_font(size: int):
@@ -122,13 +122,13 @@ def make_duotone_portrait() -> tuple[np.ndarray, np.ndarray]:
     sil_edge = cv2.Canny(fg_r, 80, 180).astype(np.float32) / 255.0
     sil_edge = cv2.GaussianBlur(sil_edge, (3, 3), 0.8)
 
-    # Smooth 4-stop duotone ramp: #121019 -> #3B2848 -> #9E88BE -> #E9DFFF
+    # Smooth 4-stop warm duotone ramp: #14100E -> #5C2812 -> #D47232 -> #FFE4CC
     stops_t = np.array([0.00, 0.28, 0.66, 1.00], dtype=np.float32)
     stops_c = np.array([
-        [18, 16, 25],     # #121019
-        [68, 52, 92],     # deep violet-indigo shadow
-        [168, 148, 208],  # luminous muted lavender midtone
-        [233, 223, 255],  # #E9DFFF crisp highlight
+        [20, 16, 14],     # #14100E
+        [92, 40, 18],     # deep burnt sienna shadow
+        [212, 114, 50],   # luminous warm amber-orange midtone
+        [255, 228, 204],  # #FFE4CC crisp cream highlight
     ], dtype=np.float32)
 
     out = np.zeros((FRAME_H, FRAME_W, 3), dtype=np.float32)
@@ -187,7 +187,7 @@ def build_base_chrome() -> np.ndarray:
         [FRAME_X0 - 3, FRAME_Y0 - 3, FRAME_X1 + 2, FRAME_Y1 + 2],
         radius=8,
         fill=BG_HEX,
-        outline=(92, 76, 128),
+        outline=(152, 82, 42),
         width=2,
     )
 
@@ -268,7 +268,7 @@ def render_particles_frame(p: dict, converge: float, crossfade: float, clock: fl
     yy, xx = np.mgrid[0:FRAME_H, 0:FRAME_W].astype(np.float32)
     d2 = ((xx - p["cx"]) / (FRAME_W * 0.44)) ** 2 + ((yy - p["cy"]) / (FRAME_H * 0.47)) ** 2
     glow_strength = (1.0 - 0.55 * crossfade) * np.exp(-d2 * 1.45) * 0.16
-    bg += glow_strength[:, :, None] * np.array([150, 120, 210], dtype=np.float32)
+    bg += glow_strength[:, :, None] * np.array([230, 118, 45], dtype=np.float32)
 
     if crossfade < 0.999:
         # Per-particle progress with delay
@@ -359,16 +359,16 @@ def build_gif() -> None:
         viewport = render_particles_frame(particles, conv, cf, clk, portrait)
         canvas[FRAME_Y0:FRAME_Y1, FRAME_X0:FRAME_X1] = viewport
 
-        # Subtle pulsing lavender-blue inner frame border (matches reel!)
-        br = int(round(78 + 100 * glow))
+        # Subtle pulsing warm orange-amber inner frame border
+        br = int(round(125 + 125 * glow))
         bg_c = int(round(68 + 90 * glow))
-        bb = int(round(115 + 125 * glow))
+        bb = int(round(36 + 60 * glow))
         img = Image.fromarray(canvas)
         draw = ImageDraw.Draw(img)
         draw.rounded_rectangle(
             [FRAME_X0 - 3, FRAME_Y0 - 3, FRAME_X1 + 2, FRAME_Y1 + 2],
             radius=8,
-            outline=(min(br, 233), min(bg_c, 223), min(bb, 255)),
+            outline=(min(br, 255), min(bg_c, 184), min(bb, 112)),
             width=2,
         )
         # Blinking block cursor in footer

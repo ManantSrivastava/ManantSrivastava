@@ -1,9 +1,9 @@
 """Generate the unified assets/activity-card.svg combining:
   - PUBLIC CONTRIBUTION ACTIVITY header + live animated Platane/snk snake (when --snake is passed)
-  - MONTH BY MONTH pink/lavender bar chart
+  - MONTH BY MONTH warm orange/amber bar chart
 
-Styled in the exact #121019 / #3A3843 / #E9DFFF / mauve / muted-cyan palette
-with green contribution dots matching the snake animation.
+Styled in the cohesive #14100E / #3D302A / #FF8A3D / #FFE4CC / #F7C97E palette
+with warm orange contribution boxes and a green snake.
 """
 
 import argparse
@@ -20,22 +20,22 @@ DEFAULT_OUT = ROOT / "assets" / "activity-card.svg"
 USERNAME = os.environ.get("GITHUB_USERNAME") or os.environ.get("GITHUB_REPOSITORY_OWNER") or "ManantSrivastava"
 TOKEN = os.environ.get("GITHUB_TOKEN")
 
-# Matches the #E9DFFF lavender contribution boxes on #121019 (green snake eats them!)
+# Matches the orange contribution boxes on #14100E (green snake eats them!)
 SNAKE_DOT_COLORS = [
-    "#1B1726",  # 0 contributions
-    "#4A3556",  # quartile 1
-    "#8B68A0",  # quartile 2
-    "#C1A8DE",  # quartile 3
-    "#E9DFFF",  # quartile 4
+    "#1F1815",  # 0 contributions
+    "#4D2414",  # quartile 1
+    "#8A3B17",  # quartile 2
+    "#D46224",  # quartile 3
+    "#FFAD66",  # quartile 4
 ]
 
 # Fallback static ramp (only used if no --snake SVG is supplied)
 MAUVE_LEVEL_COLORS = [
-    "#1B1726",
-    "#422B38",
-    "#6B3B58",
-    "#9E5B82",
-    "#E4B5D0",
+    "#1F1815",
+    "#4D2414",
+    "#8A3B17",
+    "#D46224",
+    "#FFAD66",
 ]
 
 
@@ -173,7 +173,7 @@ def render_svg(
         lx = col_start_px + wi * col_step_px
         if lx < w - 50:
             m_labels_svg.append(
-                f'<text x="{lx:.1f}" y="126" font-family="\'SFMono-Regular\', Consolas, \'Liberation Mono\', Menlo, monospace" font-size="11" fill="#A098A4">{lbl}</text>'
+                f'<text x="{lx:.1f}" y="126" font-family="\'SFMono-Regular\', Consolas, \'Liberation Mono\', Menlo, monospace" font-size="11" fill="#AD9A8E">{lbl}</text>'
             )
 
     if snake_parts is not None:
@@ -206,7 +206,7 @@ def render_svg(
     grid_right = 866.0
     legend_start_x = grid_right - (len(legend_colors) * 14 - 3.5)
     legend_svg = [
-        f'<text x="{legend_start_x - 8:.1f}" y="314" text-anchor="end" font-family="\'SFMono-Regular\', Consolas, \'Liberation Mono\', Menlo, monospace" font-size="10.2" fill="#A098A4" letter-spacing="0.8">LESS</text>'
+        f'<text x="{legend_start_x - 8:.1f}" y="314" text-anchor="end" font-family="\'SFMono-Regular\', Consolas, \'Liberation Mono\', Menlo, monospace" font-size="10.2" fill="#AD9A8E" letter-spacing="0.8">LESS</text>'
     ]
     for i, lc in enumerate(legend_colors):
         legend_svg.append(
@@ -230,50 +230,50 @@ def render_svg(
         if m_val is None:
             bh = 8.0
             val_txt = "—"
-            fill = "#2C2236"
+            fill = "#2B201A"
         elif m_val == 0:
             bh = 4.0
             val_txt = "0"
-            fill = "#3A3843"
+            fill = "#3D302A"
         else:
             bh = max(8.0, (m_val / max_m) * max_bar_h)
             val_txt = str(m_val)
-            fill = "url(#barPink)"
+            fill = "url(#barOrange)"
         by = bar_base_y - bh
         bars_svg.append(
-            f'<text x="{bx + bar_w / 2:.1f}" y="{by - 6:.1f}" text-anchor="middle" font-family="\'SFMono-Regular\', Consolas, \'Liberation Mono\', Menlo, monospace" font-size="12" font-weight="600" fill="#A8D0DC">{val_txt}</text>'
+            f'<text x="{bx + bar_w / 2:.1f}" y="{by - 6:.1f}" text-anchor="middle" font-family="\'SFMono-Regular\', Consolas, \'Liberation Mono\', Menlo, monospace" font-size="12" font-weight="600" fill="#F7C97E">{val_txt}</text>'
             f'<rect x="{bx:.1f}" y="{by:.1f}" width="{bar_w:.1f}" height="{bh:.1f}" rx="5" fill="{fill}"/>'
-            f'<text x="{bx + bar_w / 2:.1f}" y="{bar_base_y + 15:.1f}" text-anchor="middle" font-family="\'SFMono-Regular\', Consolas, \'Liberation Mono\', Menlo, monospace" font-size="10.5" fill="#A098A4">{m_lbl.upper()}</text>'
+            f'<text x="{bx + bar_w / 2:.1f}" y="{bar_base_y + 15:.1f}" text-anchor="middle" font-family="\'SFMono-Regular\', Consolas, \'Liberation Mono\', Menlo, monospace" font-size="10.5" fill="#AD9A8E">{m_lbl.upper()}</text>'
         )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Public contribution activity with animated snake and monthly chart">
   <defs>
-    <linearGradient id="barPink" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#E9DFFF"/>
-      <stop offset="30%" stop-color="#C796AE"/>
-      <stop offset="100%" stop-color="#813E64"/>
+    <linearGradient id="barOrange" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE4CC"/>
+      <stop offset="32%" stop-color="#FF9F43"/>
+      <stop offset="100%" stop-color="#B84B1A"/>
     </linearGradient>
   </defs>
 {style_block}
   <!-- Outer card: Public Contribution Activity + live snake -->
-  <rect x="0.75" y="0.75" width="{w - 1.5}" height="{top_h}" rx="14" ry="14" fill="#121019" stroke="#3A3843" stroke-width="1.3"/>
+  <rect x="0.75" y="0.75" width="{w - 1.5}" height="{top_h}" rx="14" ry="14" fill="#14100E" stroke="#3D302A" stroke-width="1.3"/>
 
-  <text x="32" y="36" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#CAB9C7" letter-spacing="1.4">PUBLIC CONTRIBUTION ACTIVITY</text>
-  <text x="32" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#E9DFFF" letter-spacing="-0.4">{total_label}</text>
-  <text x="32" y="99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A098A4">{sub_label}</text>
+  <text x="32" y="36" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#E0BFA8" letter-spacing="1.4">PUBLIC CONTRIBUTION ACTIVITY</text>
+  <text x="32" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#FFE4CC" letter-spacing="-0.4">{total_label}</text>
+  <text x="32" y="99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#AD9A8E">{sub_label}</text>
 
   {"".join(m_labels_svg)}
 {grid_block}
 
   <!-- Heatmap footer metadata -->
-  <text x="32" y="314" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#A8D0DC" letter-spacing="0.8">PAST 12 MONTHS</text>
-  <text x="150" y="314" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#7A7883" letter-spacing="0.6">{footer_right}</text>
+  <text x="32" y="314" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#F7C97E" letter-spacing="0.8">PAST 12 MONTHS</text>
+  <text x="150" y="314" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#857368" letter-spacing="0.6">{footer_right}</text>
   {"".join(legend_svg)}
 
   <!-- Lower card: Month by Month -->
-  <rect x="0.75" y="{panel2_y}" width="{w - 1.5}" height="139" rx="14" ry="14" fill="#121019" stroke="#3A3843" stroke-width="1.3"/>
-  <text x="32" y="{panel2_y + 28}" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#C796AE" letter-spacing="1.4">MONTH BY MONTH</text>
-  <text x="174" y="{panel2_y + 28}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#A098A4">Public contributions recorded by GitHub</text>
+  <rect x="0.75" y="{panel2_y}" width="{w - 1.5}" height="139" rx="14" ry="14" fill="#14100E" stroke="#3D302A" stroke-width="1.3"/>
+  <text x="32" y="{panel2_y + 28}" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#FF8A3D" letter-spacing="1.4">MONTH BY MONTH</text>
+  <text x="174" y="{panel2_y + 28}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#AD9A8E">Public contributions recorded by GitHub</text>
   {"".join(bars_svg)}
 </svg>
 """
